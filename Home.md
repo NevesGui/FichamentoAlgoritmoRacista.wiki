@@ -8,6 +8,10 @@ O artigo trata de algoritmos em mecanismos de busca e seus vieses possivelmente 
 
 ## 2. Fichamento Bibliográfico
 
+* _White family_ (família branca) é uma família totalmente branca. (página 105-111)
+* _Black family_ (família negra) é um família totalmente negra. (página 105-111)
+* _Chatbots_ (robôs de conversa) são programas de computador que tentam simular um ser humano durante conversas com pessoas. (página 100)
+* _Gender Advertisements_ (propaganda de gênero) são imagens publicitárias com estereótipos de gênero. Também é o livro de Erving Goffman(1979) (página 102)
 
 ## 3. Fichamento de Citações
 
